@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Messages>
+  <Message MessageCode="CL000">
+    <EN>RDMS Converter - Login</EN>
+    <KO>RDMS Converter - Login</KO>
+  </Message>
+  <Message MessageCode="CL001">
+    <EN>Please print with RDMS printer.</EN>
+    <KO>RDMS프린트로 인쇄하세요.</KO>
+  </Message>  
+  <Message MessageCode="CL002">
+    <EN>Please install RDMS printer driver.</EN>
+    <KO>RDMS프린트 드라이브를 설치하세요.</KO>
+  </Message>  
+  <Message MessageCode="CL003">
+    <EN>RDMS converter is in execution already.</EN>
+    <KO>RDMS Converter를 중복으로 실행했습니다.</KO>
+  </Message>
+  <Message MessageCode="CL004">
+    <EN>Please, insert ID.</EN>
+    <KO>아이디를 입력하세요.</KO>
+  </Message>
+  <Message MessageCode="CL005">
+    <EN>Please, insert password</EN>
+    <KO>패스워드를 입력하세요.</KO>
+  </Message>
+  <Message MessageCode="CL006">
+    <EN>Time can not be set to more than 24 hours.</EN>
+    <KO>24시간이상 설정할 수 없습니다.</KO>
+  </Message>
+  <Message MessageCode="CL007">
+    <EN>Only numbers are allowed.</EN>
+    <KO>숫자만 입력하세요.</KO>
+  </Message>
+  <Message MessageCode="CL008">
+    <EN>Wrong ID or password.</EN>
+    <KO>아이디나 패스워드가 틀렸습니다.</KO>
+  </Message>
+  <Message MessageCode="CL009">
+    <EN> has no privilege to connect.</EN>
+    <KO>는 접속 권한이 없습니다.</KO>
+  </Message>
+  <Message MessageCode="CL010">
+    <EN>Login</EN>
+    <KO>로그인</KO>
+  </Message>
+  <Message MessageCode="CL011">
+    <EN>Logout</EN>
+    <KO>로그아웃</KO>
+  </Message>
+  <Message MessageCode="CL012">
+    <EN>Turn off</EN>
+    <KO>종료</KO>
+  </Message>
+  <Message MessageCode="CM001">
+    <EN>RDMS Converter - Input</EN>
+    <KO>RDMS Converter - Input</KO>
+  </Message>
+  <Message MessageCode="CM002">
+    <EN>Do you want to cancel?</EN>
+    <KO>작업을 취소하시겠습니까?</KO>
+  </Message>
+  <Message MessageCode="CM003">
+    <EN>Cann't get informations because MS-SQL server({0}) is not connected.</EN>
+    <KO>MS-SQL서버({0})에 접속할 수 없어 연동할 수 없습니다.</KO>
+  </Message>
+  <Message MessageCode="CM004">
+    <EN></EN>
+    <KO>DB연동 쿼리 오류 : </KO>
+  </Message>
+  <Message MessageCode="CM005">
+    <EN>Cann't get informations because Oracle server({0}) is not connected.</EN>
+    <KO>Oracle서버({0})에 접속할 수 없어 연동할 수 없습니다.</KO>
+  </Message>
+  <Message MessageCode="CM006">
+    <EN>Error in file information input</EN>
+    <KO>파일정보 입력 에러</KO>
+  </Message>
+  <Message MessageCode="CM007">
+    <EN>Please select binder.</EN>
+    <KO>입력하실 바인더를 선택하세요.</KO>
+  </Message>
+  <Message MessageCode="CM008">
+    <EN>Item must be filled </EN>
+    <KO>필수항목, </KO>
+  </Message>
+  <Message MessageCode="CM009">
+    <EN>There is an input error as follows.</EN>
+    <KO> - 아래와 같은 입력오류가 있습니다.</KO>
+  </Message>
+  <Message MessageCode="CM010">
+    <EN>Failed in retrieving document number.</EN>
+    <KO>문서번호를 가져오는데 실패했습니다.</KO>
+  </Message>
+  <Message MessageCode="CM011">
+    <EN>Finished</EN>
+    <KO>완료</KO>
+  </Message>
+  <Message MessageCode="CM012">
+    <EN>Save failed</EN>
+    <KO>저장 실패</KO>
+  </Message>
+  <Message MessageCode="CM013">
+    <EN>Project</EN>
+    <KO>프로젝트</KO>
+  </Message>
+  <Message MessageCode="CM014">
+    <EN>Execute LAS Convert</EN>
+    <KO>완료후 LAS 실행</KO>
+  </Message>
+  <Message MessageCode="CM015">
+    <EN>Option</EN>
+    <KO>환경설정</KO>
+  </Message>
+  <Message MessageCode="CM016">
+    <EN>Attach Files</EN>
+    <KO>첨부파일</KO>
+  </Message>
+  <Message MessageCode="CM017">
+    <EN>Input the RDMS Server IP Address.</EN>
+    <KO>RDMS 서버 위치를 입력해주세요. (RDMS 브라우저 주소의 IP만 입력해주세요.)</KO>
+  </Message>	
+  <Message MessageCode="CC000">
+    <EN>RDMS Converter - Option</EN>
+    <KO>RDMS Converter - 환경설정</KO>
+  </Message>
+  <Message MessageCode="CC001">
+    <EN>Environment modified.</EN>
+    <KO>환경을 수정하였습니다.</KO>
+  </Message>
+  <Message MessageCode="CA001">
+    <EN>RDMS Converter - AttachFile</EN>
+    <KO>RDMS Converter - 첨부파일</KO>
+  </Message>
+  <Message MessageCode="CA002">
+    <EN>Do you want initialize the list?</EN>
+    <KO>리스트를 초기화 하시겠습니까?</KO>
+  </Message>  
+  <Message MessageCode="CA003">
+    <EN>Total: {0} files</EN>
+    <KO>총: {0} 개</KO>
+  </Message>
+  <Message MessageCode="CA004">
+    <EN>initialization</EN>
+    <KO>초기화</KO>
+  </Message>
+</Messages>

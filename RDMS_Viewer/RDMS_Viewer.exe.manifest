@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<assembly manifestVersion="1.0" xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:schemas-microsoft-com:asm.v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <assemblyIdentity name="RDMS_Viewer.exe" version="2.5.2.0" processorArchitecture="x86" type="win32" />
+  <file name="PDFReader.ocx" asmv2:size="7622656">
+    <hash xmlns="urn:schemas-microsoft-com:asm.v2">
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>RBrrHlXY+KtSH1fJg1fzOZOtsDY=</dsig:DigestValue>
+    </hash>
+    <typelib tlbid="{3772a69c-98ef-4150-b291-99c4e64023f0}" version="1.0" helpdir="D:\Project\RDMS\03 Client\RDMS_Viewer\RDMS_Viewer\BaseLib\PDFReader.hlp" resourceid="0" flags="CONTROL,HASDISKIMAGE" />
+    <comClass clsid="{c1f14738-a0b7-4d6e-8d60-ad01cea8cd1f}" threadingModel="Apartment" tlbid="{3772a69c-98ef-4150-b291-99c4e64023f0}" progid="PDFREADER.PDFReaderCtrlInterface.1" description="PDFReader Control" />
+  </file>
+  <file name="PPTools.dll" asmv2:size="2322432">
+    <hash xmlns="urn:schemas-microsoft-com:asm.v2">
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>dX5YWiI6TQRpQAQjAdrjtD3si9g=</dsig:DigestValue>
+    </hash>
+    <typelib tlbid="{d2fa6ea4-8372-415c-80e8-9cba588e6415}" version="1.0" helpdir="" resourceid="0" flags="HASDISKIMAGE" />
+    <comClass clsid="{91ec4f8a-d4b1-4dc6-a5ef-4521642140ef}" threadingModel="Apartment" tlbid="{d2fa6ea4-8372-415c-80e8-9cba588e6415}" progid="PPTools.PPToolsClass.1" description="PPToolsClass Class" />
+  </file>
+</assembly>

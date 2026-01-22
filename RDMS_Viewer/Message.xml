@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Messages>
+  <Message MessageCode="VV000">
+    <EN>Can not find web service.</EN>
+    <KO>웹서비스를 찾을 수 없습니다.</KO>
+  </Message>
+  <Message MessageCode="VV001">
+    <EN>There is no parameter value.</EN>
+    <KO>파라메터값이 없습니다.</KO>
+  </Message>
+  <Message MessageCode="VV002">
+    <EN>Failed in retrieving PDF file.</EN>
+    <KO>PDF파일 가져오기를 실패했습니다.</KO>
+  </Message>
+  <Message MessageCode="VV003">
+    <EN>[Combined document]</EN>
+    <KO>[병합한 문서]</KO>
+  </Message>
+  <Message MessageCode="VV004">
+    <EN>Document ID</EN>
+    <KO>문서ID</KO>
+  </Message>
+  <Message MessageCode="VV005">
+    <EN>Document Name</EN>
+    <KO>문서명</KO>
+  </Message>
+  <Message MessageCode="VV006">
+    <EN>Loading...</EN>
+    <KO>로딩중 입니다...</KO>
+  </Message>
+  <Message MessageCode="VV007">
+    <EN>Input the RDMS Server IP Address.</EN>
+    <KO>RDMS 서버 위치를 입력해주세요. (RDMS 브라우저 주소의 IP만 입력해주세요.)</KO>
+  </Message>
+  <Message MessageCode="VT001">
+    <EN>Please select file to download.</EN>
+    <KO>다운로드할 파일을 선택하세요.</KO>
+  </Message>
+  <Message MessageCode="VT002">
+    <EN>File download complete.</EN>
+    <KO>파일 다운 완료</KO>
+  </Message>
+  <Message MessageCode="VT003">
+    <EN>There is no attached file.</EN>
+    <KO>첨부파일이 없습니다.</KO>
+  </Message>
+</Messages>
